@@ -6,7 +6,7 @@ title: "Formalize Dirichlet Divisor Problem in Lean 4"
 kind: "think"
 status: "verified"
 weight: 20
-downstream: 1
+downstream: 3
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/dirichlet-divisor-problem/#step-pm-153-formalize"
@@ -29,6 +29,7 @@ Write a clean, axiom-free Lean 4 statement capturing the exact target of Dirichl
 ### Unlocks
 
 - [[programs/dirichlet-divisor-problem/pm-153-frontier|Map barriers, subcases & attack frontier for Dirichlet Divisor Problem]]
+- [[programs/dirichlet-divisor-problem/frt_cb88972a0a5a|Push the frontier: Dirichlet Divisor Problem]]
 
 <!-- agihome:end -->
 

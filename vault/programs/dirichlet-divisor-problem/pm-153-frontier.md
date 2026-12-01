@@ -6,7 +6,7 @@ title: "Map barriers, subcases & attack frontier for Dirichlet Divisor Problem"
 kind: "think"
 status: "verified"
 weight: 30
-downstream: 0
+downstream: 2
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/dirichlet-divisor-problem/#step-pm-153-frontier"
@@ -29,6 +29,10 @@ Catalog known solved subcases, formal barriers, and concrete lemmas or counterex
 ### Requires
 
 - [[programs/dirichlet-divisor-problem/pm-153-formalize|Formalize Dirichlet Divisor Problem in Lean 4]]
+
+### Unlocks
+
+- [[programs/dirichlet-divisor-problem/frt_cb88972a0a5a|Push the frontier: Dirichlet Divisor Problem]]
 
 <!-- agihome:end -->
 

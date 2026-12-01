@@ -27,6 +27,8 @@ Let d(n) count the positive divisors of n and Delta(x)=sum_{n<=x} d(n)-x log x-(
 
 - [[programs/dirichlet-divisor-problem/pm-153-formalize|Formalize Dirichlet Divisor Problem in Lean 4]] `verified` · w20
 - [[programs/dirichlet-divisor-problem/pm-153-frontier|Map barriers, subcases & attack frontier for Dirichlet Divisor Problem]] `verified` · w30
+- [[programs/dirichlet-divisor-problem/frt_cb88972a0a5a|Push the frontier: Dirichlet Divisor Problem]] `verified` · w60
+- [[programs/dirichlet-divisor-problem/task_2b43fec2443f0020|Compute the exact full-period second moment of the frozen divisor sawtooth sum]] `verified` · w10
 
 <!-- agihome:end -->
 
